@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --color-brand-900: #1a1210;
+  --color-brand-800: #2a1f1a;
+  --color-brand-700: #3d2e25;
+  --color-brand-600: #5a4436;
+  --color-brand-500: #7a6455;
+  --color-brand-400: #9a8a7a;
+  --color-brand-300: #b8a99a;
+  --color-brand-200: #d6ccc2;
+  --color-brand-100: #ebe5df;
+  --color-brand-50: #f5f2ef;
+}
